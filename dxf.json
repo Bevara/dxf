@@ -1,6 +1,6 @@
 {
     "name": "dxf",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "CAD drawing viewer (DXF)",
     "filters": [
         "dxfdec"
@@ -18,6 +18,7 @@
     },
     "using": [
         "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
         "mm_solver_1.0.1",
         "mm_solver_1.0.2",
         "mm_solver_1.0.3",
@@ -30,7 +31,8 @@
         "mm_solver_1.0.10",
         "mm_solver_1.0.11",
         "mm_solver_1.0.14",
-        "mm_solver_1.0.15"
+        "mm_solver_1.0.15",
+        "mm_solver_1.0.17"
     ],
     "patents": {
         "status": "royalty-free",
